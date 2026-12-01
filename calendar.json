@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-01T07:01:06.632Z",
-  "start": "2026-10-01T07:00:00.000Z",
-  "end": "2027-11-01T07:00:00.000Z",
+  "updated": "2026-12-01T07:12:23.018Z",
+  "start": "2026-11-01T07:00:00.000Z",
+  "end": "2027-12-01T07:00:00.000Z",
   "calendars": [
     {
       "name": "Holidays in United States",
@@ -45,126 +45,6 @@
     }
   ],
   "events": [
-    {
-      "id": "20261012_ulmd1kltcra97jfi42oujqdnms@google.com",
-      "title": "Columbus Day",
-      "start": "2026-10-12T07:00:00.000Z",
-      "end": "2026-10-13T07:00:00.000Z",
-      "allDay": true,
-      "calendar": "Holidays in United States",
-      "color": "#C9A227",
-      "location": ""
-    },
-    {
-      "id": "1t0c6j33ahiuuq4cfqvae2vp7l@google.com",
-      "title": "Qi Gong ",
-      "start": "2026-10-23T16:30:00.000Z",
-      "end": "2026-10-23T18:00:00.000Z",
-      "allDay": false,
-      "calendar": "Qi Gong - Karen",
-      "color": "#6A8EAE",
-      "location": "Green Valley Recreation Las Campanas Center, 565 W Belltower Dr, Green Valley, AZ 85614, USA"
-    },
-    {
-      "id": "2n8483o92t633kjtmbbimi7063@google.com",
-      "title": "Beginners Preparation for Tai Chi Yang Style ",
-      "start": "2026-10-26T18:30:00.000Z",
-      "end": "2026-10-26T19:30:00.000Z",
-      "allDay": false,
-      "calendar": "Beginners Preparation Yang Style 24 Form",
-      "color": "#A05A7D",
-      "location": "Green Valley Recreation Desert Hills Center, 2980 S Camino Del Sol #107 - D, Green Valley, AZ 85622, USA"
-    },
-    {
-      "id": "0002ssv6lksotvpcqubm4qfdlb@google.com",
-      "title": "New Member Orientation ",
-      "start": "2026-10-26T19:30:00.000Z",
-      "end": "2026-10-26T20:00:00.000Z",
-      "allDay": false,
-      "calendar": "New Member Orientation - Dean & Karen",
-      "color": "#6B8E23",
-      "location": "Green Valley Recreation Desert Hills Center, 2980 S Camino Del Sol, Green Valley, AZ 85622, USA"
-    },
-    {
-      "id": "3igp2d14cil115ioafodeo0ciq@google.com",
-      "title": "Beginners Tai Chi Class, Yang Style 24 Form ",
-      "start": "2026-10-26T20:00:00.000Z",
-      "end": "2026-10-26T21:00:00.000Z",
-      "allDay": false,
-      "calendar": "Beginners Preparation Yang Style 24 Form",
-      "color": "#A05A7D",
-      "location": "Green Valley Recreation Desert Hills Center, 2980 S Camino Del Sol, Green Valley, AZ 85622, USA"
-    },
-    {
-      "id": "5d3sl9p2fah2g1d8s7b3b124cc@google.com",
-      "title": "Intermediate Tai Chi Yang 24 Form - Kathy",
-      "start": "2026-10-26T21:00:00.000Z",
-      "end": "2026-10-26T22:00:00.000Z",
-      "allDay": false,
-      "calendar": "Intermediate Tai Chi Yang Style 24 Form - Kathy",
-      "color": "#2A9D8F",
-      "location": "Green Valley Recreation Desert Hills Center, 2980 S Camino Del Sol, Green Valley, AZ 85622, USA"
-    },
-    {
-      "id": "7k7q3up0vsua3mqt279j6pkvgm@google.com",
-      "title": "Advanced Tai Chi ",
-      "start": "2026-10-27T16:30:00.000Z",
-      "end": "2026-10-27T18:00:00.000Z",
-      "allDay": false,
-      "calendar": "Advanced Tai Chi Yang Style - Marty",
-      "color": "#7A7A7A",
-      "location": "Santa Rita Springs Recreation Center, 921 W Via Rio Fuerte, Green Valley, AZ 85614, USA"
-    },
-    {
-      "id": "7jt8f0do2r1soh63p1l6unj718@google.com",
-      "title": "Intermediate Tai Chi Yang Style 24 Form ",
-      "start": "2026-10-28T21:00:00.000Z",
-      "end": "2026-10-28T22:00:00.000Z",
-      "allDay": false,
-      "calendar": "Intermediate Tai Chi, Yang Style 24 Form- Christine",
-      "color": "#C65D57",
-      "location": "Santa Rita Springs Recreation Center, 921 W Via Rio Fuerte, Green Valley, AZ 85614, USA"
-    },
-    {
-      "id": "1d2f9lfqv6kcplok2v7sipn6ph@google.com",
-      "title": "Beginners Tai Chi Class, Yang Style 24 Form ",
-      "start": "2026-10-28T22:00:00.000Z",
-      "end": "2026-10-28T23:00:00.000Z",
-      "allDay": false,
-      "calendar": "Beginners Tai Chi Yang Style 24 Form - Christine",
-      "color": "#6A8EAE",
-      "location": "Santa Rita Springs Recreation Center, 921 W Via Rio Fuerte, Green Valley, AZ 85614, USA"
-    },
-    {
-      "id": "4se1i2prnjcs35u5mrn8k2vnt4@google.com",
-      "title": "Intermediate Yang Style 10 Form ",
-      "start": "2026-10-29T17:00:00.000Z",
-      "end": "2026-10-29T18:00:00.000Z",
-      "allDay": false,
-      "calendar": "Intermediate Yang Style 10 Form - Don",
-      "color": "#A05A7D",
-      "location": "Green Valley Recreation Desert Hills Center, 2980 S Camino Del Sol, Green Valley, AZ 85622, USA"
-    },
-    {
-      "id": "1t0c6j33ahiuuq4cfqvae2vp7l_R20261030T163000@google.com",
-      "title": "Qi Gong ",
-      "start": "2026-10-30T16:30:00.000Z",
-      "end": "2026-10-30T18:00:00.000Z",
-      "allDay": false,
-      "calendar": "Qi Gong - Karen",
-      "color": "#6A8EAE",
-      "location": "Green Valley Recreation Las Campanas Center, 565 W Belltower Dr, Green Valley, AZ 85614, USA"
-    },
-    {
-      "id": "20261031_jg75kt4ps505q4u01pbpictp2o@google.com",
-      "title": "Halloween",
-      "start": "2026-10-31T07:00:00.000Z",
-      "end": "2026-11-01T07:00:00.000Z",
-      "allDay": true,
-      "calendar": "Holidays in United States",
-      "color": "#C9A227",
-      "location": ""
-    },
     {
       "id": "20261101_voardu9lrttj7tgf1qc0b9d8cg@google.com",
       "title": "Daylight Saving Time ends",
@@ -6174,6 +6054,546 @@
       "calendar": "Holidays in United States",
       "color": "#C9A227",
       "location": ""
+    },
+    {
+      "id": "2n8483o92t633kjtmbbimi7063_R20261116T183000@google.com",
+      "title": "Beginners Preparation for Tai Chi Yang Style - Brenda",
+      "start": "2027-11-01T18:30:00.000Z",
+      "end": "2027-11-01T19:30:00.000Z",
+      "allDay": false,
+      "calendar": "Beginners Preparation Yang Style 24 Form",
+      "color": "#A05A7D",
+      "location": "Green Valley Recreation Desert Hills Center, 2980 S Camino Del Sol #107 - D, Green Valley, AZ 85622, USA"
+    },
+    {
+      "id": "0002ssv6lksotvpcqubm4qfdlb@google.com",
+      "title": "New Member Orientation ",
+      "start": "2027-11-01T19:30:00.000Z",
+      "end": "2027-11-01T20:00:00.000Z",
+      "allDay": false,
+      "calendar": "New Member Orientation - Dean & Karen",
+      "color": "#6B8E23",
+      "location": "Green Valley Recreation Desert Hills Center, 2980 S Camino Del Sol, Green Valley, AZ 85622, USA"
+    },
+    {
+      "id": "3igp2d14cil115ioafodeo0ciq_R20261116T200000@google.com",
+      "title": "Beginners Tai Chi Class, Yang Style 24 Form - Dean",
+      "start": "2027-11-01T20:00:00.000Z",
+      "end": "2027-11-01T21:00:00.000Z",
+      "allDay": false,
+      "calendar": "Beginners Preparation Yang Style 24 Form",
+      "color": "#A05A7D",
+      "location": "Green Valley Recreation Desert Hills Center, 2980 S Camino Del Sol, Green Valley, AZ 85622, USA"
+    },
+    {
+      "id": "5d3sl9p2fah2g1d8s7b3b124cc@google.com",
+      "title": "Intermediate Tai Chi Yang 24 Form - Kathy",
+      "start": "2027-11-01T21:00:00.000Z",
+      "end": "2027-11-01T22:00:00.000Z",
+      "allDay": false,
+      "calendar": "Intermediate Tai Chi Yang Style 24 Form - Kathy",
+      "color": "#2A9D8F",
+      "location": "Green Valley Recreation Desert Hills Center, 2980 S Camino Del Sol, Green Valley, AZ 85622, USA"
+    },
+    {
+      "id": "20271102_dk8iu7bjv3o2d71bmchf12f48s@google.com",
+      "title": "Election Day",
+      "start": "2027-11-02T07:00:00.000Z",
+      "end": "2027-11-03T07:00:00.000Z",
+      "allDay": true,
+      "calendar": "Holidays in United States",
+      "color": "#C9A227",
+      "location": ""
+    },
+    {
+      "id": "7k7q3up0vsua3mqt279j6pkvgm_R20261103T163000@google.com",
+      "title": "Advanced Tai Chi- Marty",
+      "start": "2027-11-02T16:30:00.000Z",
+      "end": "2027-11-02T18:00:00.000Z",
+      "allDay": false,
+      "calendar": "Advanced Tai Chi Yang Style - Marty",
+      "color": "#7A7A7A",
+      "location": "Santa Rita Springs Recreation Center, 921 W Via Rio Fuerte, Green Valley, AZ 85614, USA"
+    },
+    {
+      "id": "7jt8f0do2r1soh63p1l6unj718_R20261118T210000@google.com",
+      "title": "Intermediate Tai Chi Yang Style 24 Form - Christine",
+      "start": "2027-11-03T21:00:00.000Z",
+      "end": "2027-11-03T22:00:00.000Z",
+      "allDay": false,
+      "calendar": "Intermediate Tai Chi, Yang Style 24 Form- Christine",
+      "color": "#C65D57",
+      "location": "Santa Rita Springs Recreation Center, 921 W Via Rio Fuerte, Green Valley, AZ 85614, USA"
+    },
+    {
+      "id": "1d2f9lfqv6kcplok2v7sipn6ph_R20261118T220000@google.com",
+      "title": "Beginners Tai Chi Class, Yang Style 24 Form - Christine",
+      "start": "2027-11-03T22:00:00.000Z",
+      "end": "2027-11-03T23:00:00.000Z",
+      "allDay": false,
+      "calendar": "Beginners Tai Chi Yang Style 24 Form - Christine",
+      "color": "#6A8EAE",
+      "location": "Santa Rita Springs Recreation Center, 921 W Via Rio Fuerte, Green Valley, AZ 85614, USA"
+    },
+    {
+      "id": "4se1i2prnjcs35u5mrn8k2vnt4@google.com",
+      "title": "Intermediate Yang Style 10 Form ",
+      "start": "2027-11-04T17:00:00.000Z",
+      "end": "2027-11-04T18:00:00.000Z",
+      "allDay": false,
+      "calendar": "Intermediate Yang Style 10 Form - Don",
+      "color": "#A05A7D",
+      "location": "Green Valley Recreation Desert Hills Center, 2980 S Camino Del Sol, Green Valley, AZ 85622, USA"
+    },
+    {
+      "id": "1t0c6j33ahiuuq4cfqvae2vp7l_R20261106T163000@google.com",
+      "title": "Qi Gong Social Time",
+      "start": "2027-11-05T16:30:00.000Z",
+      "end": "2027-11-05T17:00:00.000Z",
+      "allDay": false,
+      "calendar": "Qi Gong - Karen",
+      "color": "#6A8EAE",
+      "location": "Green Valley Recreation Las Campanas Center, 565 W Belltower Dr, Green Valley, AZ 85614, USA"
+    },
+    {
+      "id": "1i2m6096gmg8vh8jepd21jp0qm_R20261120T170000@google.com",
+      "title": "Qi Gong - Karen",
+      "start": "2027-11-05T17:00:00.000Z",
+      "end": "2027-11-05T17:45:00.000Z",
+      "allDay": false,
+      "calendar": "Qi Gong - Karen",
+      "color": "#6A8EAE",
+      "location": "Green Valley Recreation Las Campanas Center, 565 W Belltower Dr, Green Valley, AZ 85614, USA"
+    },
+    {
+      "id": "2etghtul7k0eaj77rbiu39nh0c@google.com",
+      "title": "Qi Gong/Tai Chi Short Practice ",
+      "start": "2027-11-05T17:45:00.000Z",
+      "end": "2027-11-05T18:00:00.000Z",
+      "allDay": false,
+      "calendar": "Qi Gong - Karen",
+      "color": "#6A8EAE",
+      "location": "Green Valley Recreation Las Campanas Center, 565 W Belltower Dr, Green Valley, AZ 85614, USA"
+    },
+    {
+      "id": "20271107_1kj13mnc8fqvv6lhd5icmn5mgs@google.com",
+      "title": "Daylight Saving Time ends",
+      "start": "2027-11-07T07:00:00.000Z",
+      "end": "2027-11-08T07:00:00.000Z",
+      "allDay": true,
+      "calendar": "Holidays in United States",
+      "color": "#C9A227",
+      "location": ""
+    },
+    {
+      "id": "2n8483o92t633kjtmbbimi7063_R20261116T183000@google.com",
+      "title": "Beginners Preparation for Tai Chi Yang Style - Brenda",
+      "start": "2027-11-08T18:30:00.000Z",
+      "end": "2027-11-08T19:30:00.000Z",
+      "allDay": false,
+      "calendar": "Beginners Preparation Yang Style 24 Form",
+      "color": "#A05A7D",
+      "location": "Green Valley Recreation Desert Hills Center, 2980 S Camino Del Sol #107 - D, Green Valley, AZ 85622, USA"
+    },
+    {
+      "id": "0002ssv6lksotvpcqubm4qfdlb@google.com",
+      "title": "New Member Orientation ",
+      "start": "2027-11-08T19:30:00.000Z",
+      "end": "2027-11-08T20:00:00.000Z",
+      "allDay": false,
+      "calendar": "New Member Orientation - Dean & Karen",
+      "color": "#6B8E23",
+      "location": "Green Valley Recreation Desert Hills Center, 2980 S Camino Del Sol, Green Valley, AZ 85622, USA"
+    },
+    {
+      "id": "3igp2d14cil115ioafodeo0ciq_R20261116T200000@google.com",
+      "title": "Beginners Tai Chi Class, Yang Style 24 Form - Dean",
+      "start": "2027-11-08T20:00:00.000Z",
+      "end": "2027-11-08T21:00:00.000Z",
+      "allDay": false,
+      "calendar": "Beginners Preparation Yang Style 24 Form",
+      "color": "#A05A7D",
+      "location": "Green Valley Recreation Desert Hills Center, 2980 S Camino Del Sol, Green Valley, AZ 85622, USA"
+    },
+    {
+      "id": "5d3sl9p2fah2g1d8s7b3b124cc@google.com",
+      "title": "Intermediate Tai Chi Yang 24 Form - Kathy",
+      "start": "2027-11-08T21:00:00.000Z",
+      "end": "2027-11-08T22:00:00.000Z",
+      "allDay": false,
+      "calendar": "Intermediate Tai Chi Yang Style 24 Form - Kathy",
+      "color": "#2A9D8F",
+      "location": "Green Valley Recreation Desert Hills Center, 2980 S Camino Del Sol, Green Valley, AZ 85622, USA"
+    },
+    {
+      "id": "7k7q3up0vsua3mqt279j6pkvgm_R20261103T163000@google.com",
+      "title": "Advanced Tai Chi- Marty",
+      "start": "2027-11-09T16:30:00.000Z",
+      "end": "2027-11-09T18:00:00.000Z",
+      "allDay": false,
+      "calendar": "Advanced Tai Chi Yang Style - Marty",
+      "color": "#7A7A7A",
+      "location": "Santa Rita Springs Recreation Center, 921 W Via Rio Fuerte, Green Valley, AZ 85614, USA"
+    },
+    {
+      "id": "7jt8f0do2r1soh63p1l6unj718_R20261118T210000@google.com",
+      "title": "Intermediate Tai Chi Yang Style 24 Form - Christine",
+      "start": "2027-11-10T21:00:00.000Z",
+      "end": "2027-11-10T22:00:00.000Z",
+      "allDay": false,
+      "calendar": "Intermediate Tai Chi, Yang Style 24 Form- Christine",
+      "color": "#C65D57",
+      "location": "Santa Rita Springs Recreation Center, 921 W Via Rio Fuerte, Green Valley, AZ 85614, USA"
+    },
+    {
+      "id": "1d2f9lfqv6kcplok2v7sipn6ph_R20261118T220000@google.com",
+      "title": "Beginners Tai Chi Class, Yang Style 24 Form - Christine",
+      "start": "2027-11-10T22:00:00.000Z",
+      "end": "2027-11-10T23:00:00.000Z",
+      "allDay": false,
+      "calendar": "Beginners Tai Chi Yang Style 24 Form - Christine",
+      "color": "#6A8EAE",
+      "location": "Santa Rita Springs Recreation Center, 921 W Via Rio Fuerte, Green Valley, AZ 85614, USA"
+    },
+    {
+      "id": "20271111_b1o5i4rihtc0k3ifgk3pko6tdk@google.com",
+      "title": "Veterans Day",
+      "start": "2027-11-11T07:00:00.000Z",
+      "end": "2027-11-12T07:00:00.000Z",
+      "allDay": true,
+      "calendar": "Holidays in United States",
+      "color": "#C9A227",
+      "location": ""
+    },
+    {
+      "id": "4se1i2prnjcs35u5mrn8k2vnt4@google.com",
+      "title": "Intermediate Yang Style 10 Form ",
+      "start": "2027-11-11T17:00:00.000Z",
+      "end": "2027-11-11T18:00:00.000Z",
+      "allDay": false,
+      "calendar": "Intermediate Yang Style 10 Form - Don",
+      "color": "#A05A7D",
+      "location": "Green Valley Recreation Desert Hills Center, 2980 S Camino Del Sol, Green Valley, AZ 85622, USA"
+    },
+    {
+      "id": "1t0c6j33ahiuuq4cfqvae2vp7l_R20261106T163000@google.com",
+      "title": "Qi Gong Social Time",
+      "start": "2027-11-12T16:30:00.000Z",
+      "end": "2027-11-12T17:00:00.000Z",
+      "allDay": false,
+      "calendar": "Qi Gong - Karen",
+      "color": "#6A8EAE",
+      "location": "Green Valley Recreation Las Campanas Center, 565 W Belltower Dr, Green Valley, AZ 85614, USA"
+    },
+    {
+      "id": "1i2m6096gmg8vh8jepd21jp0qm_R20261120T170000@google.com",
+      "title": "Qi Gong - Karen",
+      "start": "2027-11-12T17:00:00.000Z",
+      "end": "2027-11-12T17:45:00.000Z",
+      "allDay": false,
+      "calendar": "Qi Gong - Karen",
+      "color": "#6A8EAE",
+      "location": "Green Valley Recreation Las Campanas Center, 565 W Belltower Dr, Green Valley, AZ 85614, USA"
+    },
+    {
+      "id": "2etghtul7k0eaj77rbiu39nh0c@google.com",
+      "title": "Qi Gong/Tai Chi Short Practice ",
+      "start": "2027-11-12T17:45:00.000Z",
+      "end": "2027-11-12T18:00:00.000Z",
+      "allDay": false,
+      "calendar": "Qi Gong - Karen",
+      "color": "#6A8EAE",
+      "location": "Green Valley Recreation Las Campanas Center, 565 W Belltower Dr, Green Valley, AZ 85614, USA"
+    },
+    {
+      "id": "2n8483o92t633kjtmbbimi7063_R20261116T183000@google.com",
+      "title": "Beginners Preparation for Tai Chi Yang Style - Brenda",
+      "start": "2027-11-15T18:30:00.000Z",
+      "end": "2027-11-15T19:30:00.000Z",
+      "allDay": false,
+      "calendar": "Beginners Preparation Yang Style 24 Form",
+      "color": "#A05A7D",
+      "location": "Green Valley Recreation Desert Hills Center, 2980 S Camino Del Sol #107 - D, Green Valley, AZ 85622, USA"
+    },
+    {
+      "id": "0002ssv6lksotvpcqubm4qfdlb@google.com",
+      "title": "New Member Orientation ",
+      "start": "2027-11-15T19:30:00.000Z",
+      "end": "2027-11-15T20:00:00.000Z",
+      "allDay": false,
+      "calendar": "New Member Orientation - Dean & Karen",
+      "color": "#6B8E23",
+      "location": "Green Valley Recreation Desert Hills Center, 2980 S Camino Del Sol, Green Valley, AZ 85622, USA"
+    },
+    {
+      "id": "3igp2d14cil115ioafodeo0ciq_R20261116T200000@google.com",
+      "title": "Beginners Tai Chi Class, Yang Style 24 Form - Dean",
+      "start": "2027-11-15T20:00:00.000Z",
+      "end": "2027-11-15T21:00:00.000Z",
+      "allDay": false,
+      "calendar": "Beginners Preparation Yang Style 24 Form",
+      "color": "#A05A7D",
+      "location": "Green Valley Recreation Desert Hills Center, 2980 S Camino Del Sol, Green Valley, AZ 85622, USA"
+    },
+    {
+      "id": "5d3sl9p2fah2g1d8s7b3b124cc@google.com",
+      "title": "Intermediate Tai Chi Yang 24 Form - Kathy",
+      "start": "2027-11-15T21:00:00.000Z",
+      "end": "2027-11-15T22:00:00.000Z",
+      "allDay": false,
+      "calendar": "Intermediate Tai Chi Yang Style 24 Form - Kathy",
+      "color": "#2A9D8F",
+      "location": "Green Valley Recreation Desert Hills Center, 2980 S Camino Del Sol, Green Valley, AZ 85622, USA"
+    },
+    {
+      "id": "7k7q3up0vsua3mqt279j6pkvgm_R20261103T163000@google.com",
+      "title": "Advanced Tai Chi- Marty",
+      "start": "2027-11-16T16:30:00.000Z",
+      "end": "2027-11-16T18:00:00.000Z",
+      "allDay": false,
+      "calendar": "Advanced Tai Chi Yang Style - Marty",
+      "color": "#7A7A7A",
+      "location": "Santa Rita Springs Recreation Center, 921 W Via Rio Fuerte, Green Valley, AZ 85614, USA"
+    },
+    {
+      "id": "7jt8f0do2r1soh63p1l6unj718_R20261118T210000@google.com",
+      "title": "Intermediate Tai Chi Yang Style 24 Form - Christine",
+      "start": "2027-11-17T21:00:00.000Z",
+      "end": "2027-11-17T22:00:00.000Z",
+      "allDay": false,
+      "calendar": "Intermediate Tai Chi, Yang Style 24 Form- Christine",
+      "color": "#C65D57",
+      "location": "Santa Rita Springs Recreation Center, 921 W Via Rio Fuerte, Green Valley, AZ 85614, USA"
+    },
+    {
+      "id": "1d2f9lfqv6kcplok2v7sipn6ph_R20261118T220000@google.com",
+      "title": "Beginners Tai Chi Class, Yang Style 24 Form - Christine",
+      "start": "2027-11-17T22:00:00.000Z",
+      "end": "2027-11-17T23:00:00.000Z",
+      "allDay": false,
+      "calendar": "Beginners Tai Chi Yang Style 24 Form - Christine",
+      "color": "#6A8EAE",
+      "location": "Santa Rita Springs Recreation Center, 921 W Via Rio Fuerte, Green Valley, AZ 85614, USA"
+    },
+    {
+      "id": "4se1i2prnjcs35u5mrn8k2vnt4@google.com",
+      "title": "Intermediate Yang Style 10 Form ",
+      "start": "2027-11-18T17:00:00.000Z",
+      "end": "2027-11-18T18:00:00.000Z",
+      "allDay": false,
+      "calendar": "Intermediate Yang Style 10 Form - Don",
+      "color": "#A05A7D",
+      "location": "Green Valley Recreation Desert Hills Center, 2980 S Camino Del Sol, Green Valley, AZ 85622, USA"
+    },
+    {
+      "id": "1t0c6j33ahiuuq4cfqvae2vp7l_R20261106T163000@google.com",
+      "title": "Qi Gong Social Time",
+      "start": "2027-11-19T16:30:00.000Z",
+      "end": "2027-11-19T17:00:00.000Z",
+      "allDay": false,
+      "calendar": "Qi Gong - Karen",
+      "color": "#6A8EAE",
+      "location": "Green Valley Recreation Las Campanas Center, 565 W Belltower Dr, Green Valley, AZ 85614, USA"
+    },
+    {
+      "id": "1i2m6096gmg8vh8jepd21jp0qm_R20261120T170000@google.com",
+      "title": "Qi Gong - Karen",
+      "start": "2027-11-19T17:00:00.000Z",
+      "end": "2027-11-19T17:45:00.000Z",
+      "allDay": false,
+      "calendar": "Qi Gong - Karen",
+      "color": "#6A8EAE",
+      "location": "Green Valley Recreation Las Campanas Center, 565 W Belltower Dr, Green Valley, AZ 85614, USA"
+    },
+    {
+      "id": "2etghtul7k0eaj77rbiu39nh0c@google.com",
+      "title": "Qi Gong/Tai Chi Short Practice ",
+      "start": "2027-11-19T17:45:00.000Z",
+      "end": "2027-11-19T18:00:00.000Z",
+      "allDay": false,
+      "calendar": "Qi Gong - Karen",
+      "color": "#6A8EAE",
+      "location": "Green Valley Recreation Las Campanas Center, 565 W Belltower Dr, Green Valley, AZ 85614, USA"
+    },
+    {
+      "id": "2n8483o92t633kjtmbbimi7063_R20261116T183000@google.com",
+      "title": "Beginners Preparation for Tai Chi Yang Style - Brenda",
+      "start": "2027-11-22T18:30:00.000Z",
+      "end": "2027-11-22T19:30:00.000Z",
+      "allDay": false,
+      "calendar": "Beginners Preparation Yang Style 24 Form",
+      "color": "#A05A7D",
+      "location": "Green Valley Recreation Desert Hills Center, 2980 S Camino Del Sol #107 - D, Green Valley, AZ 85622, USA"
+    },
+    {
+      "id": "0002ssv6lksotvpcqubm4qfdlb@google.com",
+      "title": "New Member Orientation ",
+      "start": "2027-11-22T19:30:00.000Z",
+      "end": "2027-11-22T20:00:00.000Z",
+      "allDay": false,
+      "calendar": "New Member Orientation - Dean & Karen",
+      "color": "#6B8E23",
+      "location": "Green Valley Recreation Desert Hills Center, 2980 S Camino Del Sol, Green Valley, AZ 85622, USA"
+    },
+    {
+      "id": "3igp2d14cil115ioafodeo0ciq_R20261116T200000@google.com",
+      "title": "Beginners Tai Chi Class, Yang Style 24 Form - Dean",
+      "start": "2027-11-22T20:00:00.000Z",
+      "end": "2027-11-22T21:00:00.000Z",
+      "allDay": false,
+      "calendar": "Beginners Preparation Yang Style 24 Form",
+      "color": "#A05A7D",
+      "location": "Green Valley Recreation Desert Hills Center, 2980 S Camino Del Sol, Green Valley, AZ 85622, USA"
+    },
+    {
+      "id": "5d3sl9p2fah2g1d8s7b3b124cc@google.com",
+      "title": "Intermediate Tai Chi Yang 24 Form - Kathy",
+      "start": "2027-11-22T21:00:00.000Z",
+      "end": "2027-11-22T22:00:00.000Z",
+      "allDay": false,
+      "calendar": "Intermediate Tai Chi Yang Style 24 Form - Kathy",
+      "color": "#2A9D8F",
+      "location": "Green Valley Recreation Desert Hills Center, 2980 S Camino Del Sol, Green Valley, AZ 85622, USA"
+    },
+    {
+      "id": "7k7q3up0vsua3mqt279j6pkvgm_R20261103T163000@google.com",
+      "title": "Advanced Tai Chi- Marty",
+      "start": "2027-11-23T16:30:00.000Z",
+      "end": "2027-11-23T18:00:00.000Z",
+      "allDay": false,
+      "calendar": "Advanced Tai Chi Yang Style - Marty",
+      "color": "#7A7A7A",
+      "location": "Santa Rita Springs Recreation Center, 921 W Via Rio Fuerte, Green Valley, AZ 85614, USA"
+    },
+    {
+      "id": "7jt8f0do2r1soh63p1l6unj718_R20261118T210000@google.com",
+      "title": "Intermediate Tai Chi Yang Style 24 Form - Christine",
+      "start": "2027-11-24T21:00:00.000Z",
+      "end": "2027-11-24T22:00:00.000Z",
+      "allDay": false,
+      "calendar": "Intermediate Tai Chi, Yang Style 24 Form- Christine",
+      "color": "#C65D57",
+      "location": "Santa Rita Springs Recreation Center, 921 W Via Rio Fuerte, Green Valley, AZ 85614, USA"
+    },
+    {
+      "id": "1d2f9lfqv6kcplok2v7sipn6ph_R20261118T220000@google.com",
+      "title": "Beginners Tai Chi Class, Yang Style 24 Form - Christine",
+      "start": "2027-11-24T22:00:00.000Z",
+      "end": "2027-11-24T23:00:00.000Z",
+      "allDay": false,
+      "calendar": "Beginners Tai Chi Yang Style 24 Form - Christine",
+      "color": "#6A8EAE",
+      "location": "Santa Rita Springs Recreation Center, 921 W Via Rio Fuerte, Green Valley, AZ 85614, USA"
+    },
+    {
+      "id": "20271125_nvmjfbrnegkvku7ge08j824rgs@google.com",
+      "title": "Thanksgiving Day",
+      "start": "2027-11-25T07:00:00.000Z",
+      "end": "2027-11-26T07:00:00.000Z",
+      "allDay": true,
+      "calendar": "Holidays in United States",
+      "color": "#C9A227",
+      "location": ""
+    },
+    {
+      "id": "4se1i2prnjcs35u5mrn8k2vnt4@google.com",
+      "title": "Intermediate Yang Style 10 Form ",
+      "start": "2027-11-25T17:00:00.000Z",
+      "end": "2027-11-25T18:00:00.000Z",
+      "allDay": false,
+      "calendar": "Intermediate Yang Style 10 Form - Don",
+      "color": "#A05A7D",
+      "location": "Green Valley Recreation Desert Hills Center, 2980 S Camino Del Sol, Green Valley, AZ 85622, USA"
+    },
+    {
+      "id": "20271126_en66tntb0dg4jac7gomcav2rfk@google.com",
+      "title": "Black Friday",
+      "start": "2027-11-26T07:00:00.000Z",
+      "end": "2027-11-27T07:00:00.000Z",
+      "allDay": true,
+      "calendar": "Holidays in United States",
+      "color": "#C9A227",
+      "location": ""
+    },
+    {
+      "id": "1t0c6j33ahiuuq4cfqvae2vp7l_R20261106T163000@google.com",
+      "title": "Qi Gong Social Time",
+      "start": "2027-11-26T16:30:00.000Z",
+      "end": "2027-11-26T17:00:00.000Z",
+      "allDay": false,
+      "calendar": "Qi Gong - Karen",
+      "color": "#6A8EAE",
+      "location": "Green Valley Recreation Las Campanas Center, 565 W Belltower Dr, Green Valley, AZ 85614, USA"
+    },
+    {
+      "id": "1i2m6096gmg8vh8jepd21jp0qm_R20261120T170000@google.com",
+      "title": "Qi Gong - Karen",
+      "start": "2027-11-26T17:00:00.000Z",
+      "end": "2027-11-26T17:45:00.000Z",
+      "allDay": false,
+      "calendar": "Qi Gong - Karen",
+      "color": "#6A8EAE",
+      "location": "Green Valley Recreation Las Campanas Center, 565 W Belltower Dr, Green Valley, AZ 85614, USA"
+    },
+    {
+      "id": "2etghtul7k0eaj77rbiu39nh0c@google.com",
+      "title": "Qi Gong/Tai Chi Short Practice ",
+      "start": "2027-11-26T17:45:00.000Z",
+      "end": "2027-11-26T18:00:00.000Z",
+      "allDay": false,
+      "calendar": "Qi Gong - Karen",
+      "color": "#6A8EAE",
+      "location": "Green Valley Recreation Las Campanas Center, 565 W Belltower Dr, Green Valley, AZ 85614, USA"
+    },
+    {
+      "id": "2n8483o92t633kjtmbbimi7063_R20261116T183000@google.com",
+      "title": "Beginners Preparation for Tai Chi Yang Style - Brenda",
+      "start": "2027-11-29T18:30:00.000Z",
+      "end": "2027-11-29T19:30:00.000Z",
+      "allDay": false,
+      "calendar": "Beginners Preparation Yang Style 24 Form",
+      "color": "#A05A7D",
+      "location": "Green Valley Recreation Desert Hills Center, 2980 S Camino Del Sol #107 - D, Green Valley, AZ 85622, USA"
+    },
+    {
+      "id": "0002ssv6lksotvpcqubm4qfdlb@google.com",
+      "title": "New Member Orientation ",
+      "start": "2027-11-29T19:30:00.000Z",
+      "end": "2027-11-29T20:00:00.000Z",
+      "allDay": false,
+      "calendar": "New Member Orientation - Dean & Karen",
+      "color": "#6B8E23",
+      "location": "Green Valley Recreation Desert Hills Center, 2980 S Camino Del Sol, Green Valley, AZ 85622, USA"
+    },
+    {
+      "id": "3igp2d14cil115ioafodeo0ciq_R20261116T200000@google.com",
+      "title": "Beginners Tai Chi Class, Yang Style 24 Form - Dean",
+      "start": "2027-11-29T20:00:00.000Z",
+      "end": "2027-11-29T21:00:00.000Z",
+      "allDay": false,
+      "calendar": "Beginners Preparation Yang Style 24 Form",
+      "color": "#A05A7D",
+      "location": "Green Valley Recreation Desert Hills Center, 2980 S Camino Del Sol, Green Valley, AZ 85622, USA"
+    },
+    {
+      "id": "5d3sl9p2fah2g1d8s7b3b124cc@google.com",
+      "title": "Intermediate Tai Chi Yang 24 Form - Kathy",
+      "start": "2027-11-29T21:00:00.000Z",
+      "end": "2027-11-29T22:00:00.000Z",
+      "allDay": false,
+      "calendar": "Intermediate Tai Chi Yang Style 24 Form - Kathy",
+      "color": "#2A9D8F",
+      "location": "Green Valley Recreation Desert Hills Center, 2980 S Camino Del Sol, Green Valley, AZ 85622, USA"
+    },
+    {
+      "id": "7k7q3up0vsua3mqt279j6pkvgm_R20261103T163000@google.com",
+      "title": "Advanced Tai Chi- Marty",
+      "start": "2027-11-30T16:30:00.000Z",
+      "end": "2027-11-30T18:00:00.000Z",
+      "allDay": false,
+      "calendar": "Advanced Tai Chi Yang Style - Marty",
+      "color": "#7A7A7A",
+      "location": "Santa Rita Springs Recreation Center, 921 W Via Rio Fuerte, Green Valley, AZ 85614, USA"
     }
   ]
 }
