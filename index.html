@@ -1907,8 +1907,9 @@ function renderScheduleEvents(startDate, endDate) {
     title.className =
       "event-title";
 
-
-    if (
+  title.textContent = event.title;
+    
+    /*if (
       event.calendar ===
       "Holidays in United States"
     ) {
@@ -1921,7 +1922,7 @@ function renderScheduleEvents(startDate, endDate) {
       title.textContent =
         event.calendar;
 
-    }
+    }*/
 
 
     /* ==================================
@@ -2554,7 +2555,9 @@ function loadWeekView() {
       title.className =
         "event-title";
 
-      if (
+      title.textContent = event.title;
+      
+      /*if (
         event.calendar ===
         "Holidays in United States"
       ) {
@@ -2567,7 +2570,7 @@ function loadWeekView() {
         title.textContent =
           event.calendar;
 
-      }
+      }*/
 
 
       /* Time */
@@ -2889,7 +2892,9 @@ dayEvents.forEach(function(event, index) {
    * actual holiday name instead.
    */
 
-  if (
+  title.textContent = event.title;
+  
+  /*if (
     event.calendar ===
     "Holidays in United States"
   ) {
@@ -2902,7 +2907,7 @@ dayEvents.forEach(function(event, index) {
     title.textContent =
       event.calendar;
 
-  }
+  }*/
 
   /* Event time */
 
@@ -3068,8 +3073,9 @@ if (dayEvents.length > maxVisibleEvents) {
         title.className =
           "event-title";
 
-
-        if (
+        title.textContent = event.title;
+        
+        /*if (
           event.calendar ===
           "Holidays in United States"
         ) {
@@ -3082,7 +3088,7 @@ if (dayEvents.length > maxVisibleEvents) {
           title.textContent =
             event.calendar;
 
-        }
+        }*/
 
 
         /* Event time */
