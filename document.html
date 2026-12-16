@@ -166,26 +166,24 @@ function addHeightReporter(html) {
 
     const displayStyles = `
       <style>
-
-      /* Force the document and its page containers to be transparent */
-      html,
-      body,
-      body.doc-content,
-      body > div,
-      body > div > div {
-        background-color: transparent !important;
-        background-image: none !important;
-      }
-
-      /* Prevent the iframe document from painting a white page */
-      html {
-        background: transparent !important;
-      }
-      
-      body {
-        background: transparent !important;
-        background-color: transparent !important;
-      }
+        /* Force all document elements to have transparent backgrounds */
+        html,
+        body,
+        body *,
+        html * {
+          background: transparent !important;
+          background-color: transparent !important;
+          background-image: none !important;
+        }
+        
+        /* Ensure pseudo-elements do not introduce backgrounds */
+        *::before,
+        *::after {
+          background: transparent !important;
+          background-color: transparent !important;
+          background-image: none !important;
+        }
+     
     
         /* Preserve the original Google Docs page dimensions */
         body.doc-content {
